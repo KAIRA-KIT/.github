@@ -18,7 +18,6 @@ Welcome to the KAIRA-KIT 🤖
 | [wbk_hack_1](https://github.com/KAIRA-KIT/wbk_hack_1) | Hackathon challenge 1 |
 | [ERH-Hackathon](https://github.com/KAIRA-KIT/ERH-Hackathon) | ERH hackathon code and assets for the mobile trunk of Team "KAIRA Kreators |
 | [demo_project](https://github.com/KAIRA-KIT/demo_project) | Demo project for the demonstration in front of the Mensa |
-<!--
 
 ## Contribution guidelines
 
