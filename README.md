@@ -19,3 +19,68 @@ Welcome to the KAIRA-KIT 🤖
 | [ERH-Hackathon](https://github.com/KAIRA-KIT/ERH-Hackathon) | ERH hackathon code and assets for the mobile trunk of Team "KAIRA Kreators |
 | [demo_project](https://github.com/KAIRA-KIT/demo_project) | Demo project for the demonstration in front of the Mensa |
 | [demo-repository](https://github.com/KAIRA-KIT/demo-repository) | Demo repository showcasing GitHub features |
+
+## Contribution guidelines
+
+### Tasks
+
+Every piece of work is tracked as a task with a unique identifier. Identifiers are counted up sequentially (`1`, `2`, `3`, ...).
+
+### Branches
+
+Never commit directly to `main`. For each task, create its own branch so that work happens in isolation and merge conflicts in `main` are avoided.
+
+Branches are named as follows:
+
+```text
+<task identifier>-<first name>-<last name>
+```
+
+Example: `19-youssef-adham`
+
+Create and switch to your branch from an up-to-date `main`:
+
+```bash
+git checkout main
+git pull
+git checkout -b <task identifier>-<first name>-<last name>
+```
+
+### Pushing changes
+
+Use the following steps to push your work to your branch:
+
+1. Stage the files you want to commit. Stage individual files or whole folders, or use `git add .` to stage everything:
+
+   ```bash
+   git add <files or folders>
+
+   #or to stage all changes
+   git add .
+   ```
+
+2. Commit with a descriptive message:
+
+   ```bash
+   git commit -m "<your commit message>"
+   ```
+
+   The message must describe the change precisely, for example `Add joint limit checks to optimizer`. Do not use vague messages such as `minor changes` or `fix stuff`.
+
+3. Push your branch:
+
+   ```bash
+   git push
+   ```
+
+   On the first push of a new branch, set the upstream with `git push -u origin <task identifier>-<first name>-<last name>`.
+
+### Merge requests
+
+When your task is finished, open a merge request (GitHub calls it a "pull request") from your branch into `main`.
+
+Every merge request needs at least one approval from the `Reviewers` team before it can be merged. Request a review once your branch is ready, and address any requested changes.
+
+Only members of `Reviewers` can merge into `main`. If you are not on that team, ask a reviewer to merge your request once it has been approved.
+
+Before merging, make sure the CI workflows pass on your merge request. This is currently not enforced automatically, since that requires either a paid GitHub plan or making the repository public, neither of which we want right now, so reviewers must check it manually.
