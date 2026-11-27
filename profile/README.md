@@ -84,6 +84,7 @@ Only members of `Reviewers` can merge into `main`. If you are not on that team, 
 
 Before merging, make sure the CI workflows pass on your merge request. This is currently not enforced automatically, since that requires either a paid GitHub plan or making the repository public, neither of which we want right now, so reviewers must check it manually.
 
+<!--
 **Here are some ideas to get you started:**
 
 🙋‍♀️ A short introduction - what is your organization all about?
