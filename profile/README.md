@@ -58,13 +58,35 @@ Use the following steps to push your work to your branch:
    git add .
    ```
 
-2. Commit with a descriptive message:
+2. Commit with a descriptive message consisting of a title and a description:
 
    ```bash
-   git commit -m "<your commit message>"
+   git commit -m "<type>: <title>" -m "<description>"
    ```
 
-   The message must describe the change precisely, for example `Add joint limit checks to optimizer`. Do not use vague messages such as `minor changes` or `fix stuff`.
+   The title starts with a commit type, followed by a short, descriptive message. Keep the title to a maximum of 50 characters if possible. The description is mandatory and explains what changed and why.
+
+   Common commit types:
+
+   | Type | Use it when |
+   | --- | --- |
+   | `feat` | adding a new feature |
+   | `fix` | fixing an existing bug |
+   | `docs` | changing documentation, e.g. the README |
+   | `style` | changing formatting only, without affecting the code logic |
+   | `refactor` | restructuring code without changing its behavior |
+   | `test` | adding or adapting tests |
+   | `chore` | maintenance work, e.g. dependencies or build setup |
+
+   Example:
+
+   ```bash
+   git commit -m "fix: adapt PD values of low level controller" -m "The previous PD values were tuned for the Unitree G1. Since we deploy LUCY with different actuator types, they led to a lot of oscillations around the target joint values."
+   ```
+
+   Every commit needs a title and a description. Do not use vague messages such as `minor changes` or `fix stuff`. A merge request that contains a non-descriptive commit or a commit without a message will be rejected.
+
+   If you want to look up how to write good commit messages, see [The Art of Writing Meaningful Git Commit Messages](https://medium.com/@iambonitheuri/the-art-of-writing-meaningful-git-commit-messages-a56887a4cb49).
 
 3. Push your branch:
 
