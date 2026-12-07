@@ -10,6 +10,7 @@ Welcome to the KAIRA-KIT 🤖
 
 | Repository | Purpose |
 |---|---|
+| [Go2_nav_simulation](https://github.com/KAIRA-KIT/Go2_nav_simulation) | Gazebo simulation of the Unitree Go2 quadruped in an aws warehouse |
 | [LUCY_simulation](https://github.com/KAIRA-KIT/LUCY_simulation) | MuJoCo simulation for the flagship project LUCY: a dual-gait anthropoid |
 | [UR_simulation](https://github.com/KAIRA-KIT/UR_simulation) | MuJoCo simulation for the UR10e and UR5e robot arms |
 | [lucy_v1_optimization_script](https://github.com/KAIRA-KIT/lucy_v1_optimization_script) | Optimization script for Lucy's link lengths, joint axis positions and center of mass |
